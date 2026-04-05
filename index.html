@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hurly Burly — Smart. Loud. Entertaining.</title>
+  <meta name="description" content="Hurly Burly are a Brighton-based rock band delivering Smart, Loud and Entertaining performances of original songs and killer covers. Book us for your event." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════ NAV ══════ -->
+  <header id="site-nav" class="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">
+        <span class="nav__logo-hurly">Hurly</span>
+        <span class="nav__logo-burly">Burly</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about"   class="nav__link">About</a>
+        <a href="#music"   class="nav__link">Music</a>
+        <a href="#live"    class="nav__link">Live</a>
+        <a href="#watch"   class="nav__link">Watch</a>
+        <a href="#gallery" class="nav__link">Gallery</a>
+        <a href="#contact" class="nav__link nav__link--cta">Book Us</a>
+      </nav>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════ HERO ══════ -->
+    <section id="hero" class="hero">
+      <div class="hero__bg">
+        <img src="/images/hurlynowords.png" alt="Hurly Burly — the band" class="hero__bg-img" />
+        <div class="hero__overlay"></div>
+        <div class="hero__grain"></div>
+      </div>
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">Brighton · Est. 2024</p>
+        <h1 class="hero__title">
+          <span class="hero__title-word reveal delay-1">Hurly</span>
+          <span class="hero__title-word reveal delay-2">Burly</span>
+        </h1>
+        <p class="hero__tagline reveal delay-3">Smart. Loud. Entertaining.</p>
+        <div class="hero__ctas reveal delay-4">
+          <a href="#music" class="btn btn--primary">Listen Now</a>
+          <a href="#live"  class="btn btn--ghost">See Upcoming Shows</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ══════════════════════════════════════════ ABOUT ══════ -->
+    <section id="about" class="section about">
+      <div class="container">
+        <div class="section-label reveal">About</div>
+        <div class="about__grid">
+          <div class="about__text-col">
+            <h2 class="section-title reveal">An Eclectic<br/>Rock Ride</h2>
+            <p class="about__body reveal">
+              Hurly Burly are a four-piece rock band based in Brighton, UK. Reformed in 2024 and electrified by a new home city, we deliver sets packed with original material and handpicked covers — blending heart, humour and serious musicianship into performances that are as entertaining as they are unforgettable.
+            </p>
+            <p class="about__body reveal">
+              From headlining the Guildford Beer Festival to playing the Brighton Fringe, we've made a habit of making rooms feel alive. Whether it's an intimate pub or a festival stage, we bring the same energy: raw, real and loud enough to matter.
+            </p>
+            <div class="about__tags reveal">
+              <span class="tag">Brighton</span>
+              <span class="tag">Est. 2024</span>
+              <span class="tag">Originals + Covers</span>
+              <span class="tag">Live Music</span>
+            </div>
+          </div>
+          <div class="about__members">
+            <div class="member-card reveal">
+              <div class="member-card__inner">
+                <img src="/images/header-pic2.jpg" alt="Ian — Vocals / Rhythm Guitar" class="member-card__img" />
+                <div class="member-card__info">
+                  <h3 class="member-card__name">Ian</h3>
+                  <p class="member-card__role">Vocals / Rhythm Guitar</p>
+                </div>
+              </div>
+            </div>
+            <div class="member-card reveal delay-1">
+              <div class="member-card__inner">
+                <img src="/images/robhb.jpg" alt="Rob — Lead Guitar" class="member-card__img" />
+                <div class="member-card__info">
+                  <h3 class="member-card__name">Rob</h3>
+                  <p class="member-card__role">Lead Guitar</p>
+                </div>
+              </div>
+            </div>
+            <div class="member-card reveal delay-2">
+              <div class="member-card__inner">
+                <img src="/images/ian-stu-singing.jpg" alt="Stuart — Bass" class="member-card__img" />
+                <div class="member-card__info">
+                  <h3 class="member-card__name">Stuart</h3>
+                  <p class="member-card__role">Bass</p>
+                </div>
+              </div>
+            </div>
+            <div class="member-card reveal delay-3">
+              <div class="member-card__inner">
+                <img src="/images/guitaractionhb.jpg" alt="Roy — Drums & Percussion" class="member-card__img" />
+                <div class="member-card__info">
+                  <h3 class="member-card__name">Roy</h3>
+                  <p class="member-card__role">Drums &amp; Percussion</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ MUSIC ══════ -->
+    <section id="music" class="section music">
+      <div class="container">
+        <div class="section-label reveal">Music</div>
+        <div class="music__header">
+          <h2 class="section-title reveal">Original Material</h2>
+          <div class="music__stream-links reveal">
+            <a href="https://www.youtube.com/channel/UC6l15VaPUbFH1a3nRaOE_0g/featured" target="_blank" rel="noopener" class="stream-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.6 3.6 12 3.6 12 3.6s-7.6 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8A3 3 0 0 0 2.6 20c1.8.5 9.4.5 9.4.5s7.6 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-5.9.5-5.9s0-4-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+              YouTube
+            </a>
+            <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="stream-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+              Facebook
+            </a>
+            <a href="https://www.instagram.com/hurlyburlymusic/" target="_blank" rel="noopener" class="stream-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Audio Player -->
+        <div class="player reveal" id="audioPlayer">
+          <div class="player__track-info">
+            <div class="player__art">
+              <svg viewBox="0 0 64 64" fill="none" class="player__art-icon">
+                <circle cx="32" cy="32" r="30" stroke="var(--gold)" stroke-width="1.5"/>
+                <circle cx="32" cy="32" r="10" fill="var(--red)" opacity="0.6"/>
+                <circle cx="32" cy="32" r="3" fill="var(--gold)"/>
+              </svg>
+            </div>
+            <div class="player__meta">
+              <span class="player__title" id="playerTitle">Select a track</span>
+              <span class="player__artist">Hurly Burly</span>
+            </div>
+          </div>
+          <div class="player__controls">
+            <button class="player__btn player__btn--prev" id="prevBtn" aria-label="Previous">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+            </button>
+            <button class="player__btn player__btn--play" id="playBtn" aria-label="Play">
+              <svg id="playIcon" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <svg id="pauseIcon" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+            </button>
+            <button class="player__btn player__btn--next" id="nextBtn" aria-label="Next">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zm2-8.14L11.03 12 8 14.14V9.86zM16 6h2v12h-2z"/></svg>
+            </button>
+          </div>
+          <div class="player__progress-wrap">
+            <span class="player__time" id="currentTime">0:00</span>
+            <div class="player__progress" id="progressBar" role="slider" aria-label="Seek">
+              <div class="player__progress-fill" id="progressFill"></div>
+            </div>
+            <span class="player__time" id="duration">0:00</span>
+          </div>
+          <audio id="audioEl"></audio>
+        </div>
+
+        <!-- Track List -->
+        <ol class="tracklist reveal" id="tracklist">
+          <li class="track-row" data-src="https://hurlyburlymusic.com/music/anti-social-media" data-title="Anti-Social Media" data-index="0">
+            <span class="track-row__num">01</span>
+            <span class="track-row__title">Anti-Social Media</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Anti-Social Media">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Heart of Ink" data-index="1">
+            <span class="track-row__num">02</span>
+            <span class="track-row__title">Heart of Ink</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Heart of Ink">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Sunshine Warms the Rain" data-index="2">
+            <span class="track-row__num">03</span>
+            <span class="track-row__title">Sunshine Warms the Rain</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Sunshine Warms the Rain">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Addicted to You" data-index="3">
+            <span class="track-row__num">04</span>
+            <span class="track-row__title">Addicted to You</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Addicted to You">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Family" data-index="4">
+            <span class="track-row__num">05</span>
+            <span class="track-row__title">Family</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Family">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Pinocchio Politics" data-index="5">
+            <span class="track-row__num">06</span>
+            <span class="track-row__title">Pinocchio Politics</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Pinocchio Politics">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="I Met a Girl" data-index="6">
+            <span class="track-row__num">07</span>
+            <span class="track-row__title">I Met a Girl</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play I Met a Girl">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Snake Oil" data-index="7">
+            <span class="track-row__num">08</span>
+            <span class="track-row__title">Snake Oil</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Snake Oil">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Word Up" data-index="8">
+            <span class="track-row__num">09</span>
+            <span class="track-row__title">Word Up</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Word Up">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+          <li class="track-row" data-src="" data-title="Telegraph Road" data-index="9">
+            <span class="track-row__num">10</span>
+            <span class="track-row__title">Telegraph Road</span>
+            <span class="track-row__badge badge--original">Original</span>
+            <button class="track-row__play" aria-label="Play Telegraph Road">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </li>
+        </ol>
+        <div class="music__footer reveal">
+          <a href="/setlist.html" class="btn btn--outline">Full Song List (Originals + Covers) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ LIVE ══════ -->
+    <section id="live" class="section live">
+      <div class="container">
+        <div class="section-label reveal">Live</div>
+        <h2 class="section-title reveal">Upcoming Shows</h2>
+        <div class="gig-list">
+          <div class="gig-row reveal">
+            <div class="gig-row__date">
+              <span class="gig-row__month">APR</span>
+              <span class="gig-row__day">19</span>
+            </div>
+            <div class="gig-row__details">
+              <h3 class="gig-row__venue">Volks Railway</h3>
+              <p class="gig-row__info">Brighton &nbsp;·&nbsp; Homeless Fundraiser &nbsp;·&nbsp; 7:30PM</p>
+            </div>
+            <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="gig-row__ticket btn btn--ghost-sm">Info</a>
+          </div>
+          <div class="gig-row reveal delay-1">
+            <div class="gig-row__date">
+              <span class="gig-row__month">MAY</span>
+              <span class="gig-row__day">30</span>
+            </div>
+            <div class="gig-row__details">
+              <h3 class="gig-row__venue">Carfax Bandstand</h3>
+              <p class="gig-row__info">Horsham &nbsp;·&nbsp; Free &amp; Outdoors &nbsp;·&nbsp; 1:30PM</p>
+            </div>
+            <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="gig-row__ticket btn btn--ghost-sm">Info</a>
+          </div>
+          <div class="gig-row reveal delay-2">
+            <div class="gig-row__date">
+              <span class="gig-row__month">MAY</span>
+              <span class="gig-row__day">30</span>
+            </div>
+            <div class="gig-row__details">
+              <h3 class="gig-row__venue">The Greyhound</h3>
+              <p class="gig-row__info">Keymer &nbsp;·&nbsp; Evening Set &nbsp;·&nbsp; 8:00PM</p>
+            </div>
+            <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="gig-row__ticket btn btn--ghost-sm">Info</a>
+          </div>
+          <div class="gig-row reveal delay-3">
+            <div class="gig-row__date">
+              <span class="gig-row__month">JUN</span>
+              <span class="gig-row__day">27</span>
+            </div>
+            <div class="gig-row__details">
+              <h3 class="gig-row__venue">The Pipeline</h3>
+              <p class="gig-row__info">Brighton &nbsp;·&nbsp; Evening Set &nbsp;·&nbsp; 8:00PM</p>
+            </div>
+            <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="gig-row__ticket btn btn--ghost-sm">Tickets</a>
+          </div>
+        </div>
+        <p class="live__note reveal">More dates being added — follow us on social for announcements.</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ WATCH ══════ -->
+    <section id="watch" class="section watch">
+      <div class="container">
+        <div class="section-label reveal">Watch</div>
+        <h2 class="section-title reveal">2025 Festival Reel</h2>
+        <div class="video-wrap reveal">
+          <div class="video-overlay" id="videoOverlay">
+            <img src="/images/hbpanoramic.jpg" alt="Hurly Burly on stage — click to watch" class="video-overlay__thumb" />
+            <div class="video-overlay__darken"></div>
+            <button class="video-play-btn" id="videoPlayBtn" aria-label="Play video">
+              <svg viewBox="0 0 80 80" fill="none">
+                <circle cx="40" cy="40" r="39" stroke="white" stroke-width="1.5" opacity="0.7"/>
+                <path d="M32 27l22 13-22 13V27z" fill="white"/>
+              </svg>
+            </button>
+          </div>
+          <iframe
+            id="youtubeFrame"
+            class="video-wrap__iframe"
+            src=""
+            data-src="https://www.youtube.com/embed/videoseries?list=UC6l15VaPUbFH1a3nRaOE_0g&autoplay=1"
+            title="Hurly Burly 2025 Festival Reel"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="display:none"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ GALLERY ══════ -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-label reveal">Gallery</div>
+        <h2 class="section-title reveal">On Stage &amp; Off</h2>
+        <div class="photo-grid reveal">
+          <div class="photo-item photo-item--wide">
+            <img src="/images/gbf224peice4.jpg" alt="Hurly Burly four-piece at Guildford Beer Festival" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/brighton-fringe.jpg" alt="Hurly Burly at Brighton Fringe" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/lewesmusicfest2025.jpg" alt="Hurly Burly at Lewes Music Festival 2025" loading="lazy" />
+          </div>
+          <div class="photo-item photo-item--wide">
+            <img src="/images/hb-brunswick.jpg" alt="Hurly Burly at The Brunswick" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/oneaimrally.jpg" alt="Hurly Burly at One Aim Rally" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/guitaractionhb.jpg" alt="Guitar action live" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/buskingbrighton.jpg" alt="Busking in Brighton" loading="lazy" />
+          </div>
+          <div class="photo-item photo-item--tall">
+            <img src="/images/whitecliffs.jpg" alt="Hurly Burly at the White Cliffs" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/gbf22crowd.jpg" alt="Crowd at Guildford Beer Festival 2022" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/hurlyburlylive3.jpg" alt="Hurly Burly live" loading="lazy" />
+          </div>
+          <div class="photo-item">
+            <img src="/images/beesmouth.jpg" alt="At Beesmouth" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ CONTACT ══════ -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="section-label reveal">Book Us</div>
+        <div class="contact__grid">
+          <div class="contact__left">
+            <h2 class="section-title reveal">Let's Make<br/>Some Noise</h2>
+            <p class="contact__body reveal">
+              Looking for a band that guarantees a great night? Get in touch with your event details and we'll get back to you fast.
+            </p>
+            <div class="contact__socials reveal">
+              <a href="https://www.facebook.com/hurlyburlymusic" target="_blank" rel="noopener" class="social-icon" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.27h3.32l-.53 3.49h-2.79V24C19.61 23.1 24 18.1 24 12.07z"/></svg>
+              </a>
+              <a href="https://www.instagram.com/hurlyburlymusic/" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/channel/UC6l15VaPUbFH1a3nRaOE_0g/featured" target="_blank" rel="noopener" class="social-icon" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.6 3.6 12 3.6 12 3.6s-7.6 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8A3 3 0 0 0 2.6 20c1.8.5 9.4.5 9.4.5s7.6 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.8.5-5.9.5-5.9s0-4-.5-5.8zM9.7 15.5V8.5l6.3 3.5-6.3 3.5z"/></svg>
+              </a>
+              <a href="mailto:hurlyburlymusic@gmail.com" class="social-icon" aria-label="Email">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              </a>
+            </div>
+            <a href="mailto:hurlyburlymusic@gmail.com" class="contact__email reveal">hurlyburlymusic@gmail.com</a>
+          </div>
+          <div class="contact__right reveal">
+            <form class="booking-form" id="bookingForm" action="mailto:hurlyburlymusic@gmail.com" method="post" enctype="text/plain">
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="date" class="form-label">Event Date</label>
+                  <input type="date" id="date" name="date" class="form-input" />
+                </div>
+                <div class="form-group">
+                  <label for="type" class="form-label">Event Type</label>
+                  <select id="type" name="type" class="form-input">
+                    <option value="">Select...</option>
+                    <option>Festival</option>
+                    <option>Pub / Bar</option>
+                    <option>Private Party</option>
+                    <option>Corporate</option>
+                    <option>Charity / Fundraiser</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tell us about your event…" rows="4"></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">Send Enquiry</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════ FOOTER ══════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <span class="footer__logo">Hurly Burly</span>
+          <p class="footer__tagline">Smart. Loud. Entertaining.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#music">Music</a>
+          <a href="#live">Live</a>
+          <a href="#watch">Watch</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Book Us</a>
+          <a href="/setlist.html">Song List</a>
+          <a href="/press.html">Press</a>
+        </nav>
+        <div class="footer__newsletter">
+          <p class="footer__newsletter-label">Stay in the loop</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" class="newsletter-input" placeholder="your@email.com" aria-label="Email for newsletter" required />
+            <button type="submit" class="btn btn--primary btn--sm">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2025 Hurly Burly. All rights reserved.</p>
+        <div class="footer__links">
+          <a href="/press.html">Press Kit</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
